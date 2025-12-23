@@ -1,110 +1,52 @@
-🌐 Personal Portfolio Website
+🌐 Personal Portfolio Website | Web Developer | Java Developer
 
-Web Developer | Java Developer | Software Engineering Intern
-
-A professionally designed, responsive personal portfolio website that showcases my technical skills, real-world projects, internship experience, and career focus in software development.
+I’ve built a modern and responsive personal portfolio website to showcase my skills, projects, and internship experience as a final-year engineering student with a strong interest in Web Development, Java Development, and Backend Systems.
 
 🔗 Live Portfolio:
-👉 https://deepakharish17.github.io/DEEPAK-HARISH.TM-PORTFOLIO/
+👉 https://deepakharish-murali-portfolio.vercel.app/
 
-📌 Project Overview
+📌 About the Portfolio
 
-This portfolio is built as a personal branding platform to present my profile in a clear, structured, and recruiter-friendly manner.
-It reflects my journey as an engineering student with strong interest in web development, Java application development, and backend systems.
+This portfolio is designed as a professional platform to present my technical journey, real-world projects, and career focus in a clean and structured way.
+The website emphasizes clarity, performance, and usability, making it easy for recruiters and peers to explore my work.
 
-The website focuses on:
+🛠️ Tech Stack Used
 
-Simplicity and clarity
+HTML5 | CSS3 | JavaScript | Git & GitHub | Vercel
 
-Performance and responsiveness
+✨ Key Highlights
 
-Professional presentation of projects and experience
+• Fully responsive across all devices
+• Clean, minimal, and professional UI
+• Smooth navigation and structured layout
+• Sections covering About, Skills, Projects, Internships, Resume, and Contact
+• Resume integrated for quick and easy access
+• Optimized for fast load times and readability
 
-🎯 Purpose of This Portfolio
+📂 Projects Featured
 
-To showcase hands-on development skills
+• Parking Lot Management System (Java) – Object-oriented Java application with vehicle tracking and slot management
+• Smart Power Line Detection and Alert System – Engineering project focused on safety automation
+• Men’s World – Responsive e-commerce website
+• Cute Proposal Website – Creative frontend project
+• For My Shortii – Personal web project using HTML, CSS, and JavaScript
 
-To present internship and academic projects professionally
+🧠 Skills Showcased
 
-To provide recruiters with quick access to resume and contact details
-
-To reflect my mindset towards clean code, UI/UX awareness, and continuous learning
-
-🛠️ Technology Stack
-Technology	Purpose
-HTML5	Semantic structure and accessibility
-CSS3	Responsive layout, styling, and animations
-JavaScript	Interactivity and dynamic elements
-Git & GitHub	Version control and collaboration
-GitHub Pages	Hosting and deployment
-✨ Core Features
-
-📱 Fully responsive design (mobile, tablet, desktop)
-
-🧭 Smooth navigation with clean UI structure
-
-📄 Dedicated sections:
-
-About Me
-
-Skills & Tools
-
-Projects
-
-Internship Experience
-
-Resume
-
-Contact Information
-
-⚡ Fast loading and optimized layout
-
-🔗 Resume integration via Google Drive
-
-📂 Projects Showcased
-
-The portfolio includes a mix of academic, internship, and personal projects, highlighting both frontend and backend concepts:
-
-Parking Lot Management System (Java)
-Object-oriented Java application with slot management, vehicle tracking, and fee calculation.
-
-Smart Power Line Detection and Alert System
-Engineering project focused on safety automation and real-time alert mechanisms.
-
-Men’s World – E-commerce Website
-Frontend-focused website showcasing product listings and responsive UI design.
-
-Cute Proposal Website
-Creative personal project demonstrating UI creativity and animations.
-
-For My Shortii – Personal Web Project
-Emotion-driven static website built using clean HTML, CSS, and JavaScript.
-
-🧠 Skills Highlighted
-
-Web Development (HTML, CSS, JavaScript)
-
-Java Programming & OOP Concepts
-
-SQL & Database Handling
-
-Responsive UI Design
-
-Debugging & Problem Solving
-
-GitHub Version Control
-
-UI/UX Awareness
+Web Development | Java | SQL | OOP | Backend Fundamentals | Responsive UI Design | Debugging | Problem Solving | GitHub | UI/UX Awareness
 
 📄 Resume
 
 📎 View Resume:
-👉 https://drive.google.com/file/d/1iySQ00muOnda8FH0yUpAviNXhvbtKY4I/view
+https://drive.google.com/file/d/1iySQ00muOnda8FH0yUpAviNXhvbtKY4I/view
 
-📬 Connect With Me
+🚀 What This Portfolio Represents
 
-Email: harishdeepak35@gmail.com
+This portfolio reflects my growth as a developer, my ability to build and present real-world projects, and my focus on writing clean, maintainable code.
+I’m actively looking for opportunities where I can learn, contribute, and grow as a Web / Java / Backend Developer.
 
-LinkedIn: https://www.linkedin.com/in/deepak-harish-t-m
+📬 Let’s Connect
 
-Portfolio: https://deepakharish17.github.io/DEEPAK-HARISH.TM-PORTFOLIO/
+📧 Email: harishdeepak35@gmail.com
+
+🔗 LinkedIn: https://www.linkedin.com/in/deepak-harish-t-m
